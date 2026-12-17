@@ -1,0 +1,20 @@
+name: YogiTube
+options:
+  bundleIdPrefix: com.yogesh
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  YogiTube:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - path: YogiTube
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.yogesh.yogitube
+        MARKETING_VERSION: "4.0.0"
+        CURRENT_PROJECT_VERSION: "400"
+        SWIFT_VERSION: "5.9"
+        INFOPLIST_FILE: YogiTube/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
